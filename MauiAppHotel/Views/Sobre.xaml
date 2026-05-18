@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MauiAppHotel.Views.Sobre"
+             Title="Sobre o Aplicativo"
+             BackgroundColor="{StaticResource Gray100}">
+
+    <!-- Layout vertical centralizado para exibir as informações -->
+    <VerticalStackLayout VerticalOptions="CenterAndExpand" 
+                         Padding="30" 
+                         Spacing="25">
+
+        <!-- Título Principal -->
+        <Label Text="MauiAppHotel" 
+               FontFamily="Kalam"
+               FontSize="40" 
+               TextColor="{StaticResource Primary}"
+               HorizontalOptions="Center" />
+
+        <!-- Quadro com as informações do Desenvolvedor -->
+        <Frame Padding="20" 
+               CornerRadius="10" 
+               BorderColor="{StaticResource Primary}"
+               HasShadow="True">
+
+            <VerticalStackLayout Spacing="15">
+
+                <!-- Informação do Nome -->
+                <StackLayout>
+                    <Label Text="Desenvolvedor:" 
+                           FontAttributes="Bold" 
+                           FontSize="14" 
+                           TextColor="Gray" />
+                    <Label Text="Matheus" 
+                           FontSize="20" 
+                           FontAttributes="Bold"
+                           TextColor="{StaticResource Primary}" />
+                </StackLayout>
+
+                <!-- Linha Divisória Sutil -->
+                <BoxView HeightRequest="1" Color="LightGray" />
+
+                <!-- Informação do Ano -->
+                <StackLayout>
+                    <Label Text="Ano de Desenvolvimento:" 
+                           FontAttributes="Bold" 
+                           FontSize="14" 
+                           TextColor="Gray" />
+                    <Label Text="2026" 
+                           FontSize="18" 
+                           TextColor="{StaticResource Tertiary}" />
+                </StackLayout>
+
+            </VerticalStackLayout>
+        </Frame>
+
+    </VerticalStackLayout>
+</ContentPage>
